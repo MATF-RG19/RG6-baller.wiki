@@ -1,1 +1,1 @@
-Izvestaj 0
+[Izvestaj 00](https://github.com/MATF-RG19/RG6-baller/wiki/Izvestaj-00)
